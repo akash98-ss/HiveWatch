@@ -7,7 +7,7 @@
 ![status](https://img.shields.io/badge/status-learning%20project-orange)
 ![license](https://img.shields.io/badge/license-MIT-green)
  
-**📊 [Read the full 10-day report](docs/report-2026-11.md)** · [HTML version](docs/report-2026-11.html)
+**📊 [Read the full 10-day report](https://github.com/akash98-ss/HiveWatch/blob/main/report-2026-11.md)** · [HTML version](https://github.com/akash98-ss/HiveWatch/blob/main/report-2026-11.html)
  
 ---
  
